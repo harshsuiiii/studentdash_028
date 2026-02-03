@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+table {
+  width: 100%;
+  background: #fff;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+.stats {
+  background: white;
+  padding: 15px;
+  width: fit-content;
+  border-radius: 6px;
+}

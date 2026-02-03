@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Student Performance Dashboard</h1>
+
+<div class="controls">
+  <input type="text" id="searchInput" placeholder="Search by name">
+  <select id="sortSelect">
+    <option value="">Sort by</option>
+    <option value="asc">Marks ↑</option>
+    <option value="desc">Marks ↓</option>
+  </select>
+</div>
+
+<h2>All Students</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Marks</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="studentTable"></tbody>
+</table>
+
+<h2>📚 Study Group</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Marks (Editable)</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="groupTable"></tbody>
+</table>
+
+<div class="stats">
+  <p>Total Students: <span id="total">0</span></p>
+  <p>Average Marks: <span id="average">0</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
